@@ -1,0 +1,95 @@
+*{
+    box-sizing: border-box;
+}
+
+main{
+
+        display: grid;
+        grid-template-columns: 1fr 4fr;
+        gap: 20px;
+    grid-template-areas: 
+    "h h"
+    "n n"
+    "as ar"
+    "f f";
+}
+body{
+    background-image: url(kepek/background.jfif);
+
+}
+header{
+    background-color: aqua;
+    text-align: center;
+    padding: 10px;
+    grid-area: h;
+}
+nav{
+
+    background-color: aquamarine;
+    padding: 2px;
+    grid-area: n;
+    
+}
+a{
+    text-decoration: none;
+    color: brown;
+   
+}
+a:hover{
+    background-color: black;
+}
+
+ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    list-style-type: none;
+    padding: auto;
+    
+}
+aside{
+    grid-area: as;
+    background-color: white;
+    border-radius: 30px;
+    text-align: center;
+}
+
+article{
+    grid-area: ar;
+    background-color: white;
+    border-radius: 50px;
+}
+footer{
+    grid-area: f;
+}
+
+img{
+    width: 200px;
+    border-radius: 50px;
+    margin-bottom: 5px;
+}
+
+.kep{
+    width: 600px;
+    height: 200px;
+}
+.iras{
+    color: aqua;
+    background-color: rgb(187, 186, 186);
+    border-radius: 50px;
+    text-align: center;
+    margin-right: 100px;
+    padding: 10px;
+}
+
+
+@media screen and (max-width: 780px) {
+    main{
+             grid-template-columns: 1fr ;
+        grid-template-areas: 
+        "h"
+        "n"
+        "as"
+        "ar"
+        "f";
+    }
+}
